@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TrustMed Engineering (TME) - Medical equipment sales, installation, service and technical support.">
+  <meta name="theme-color" content="#082b4c">
+  <title>TrustMed Engineering | Medical Technology & Service</title>
+  <style>
+    :root{--navy:#082b4c;--blue:#0877bd;--cyan:#25b6c9;--ink:#152b3d;--muted:#627487;--pale:#eef6fb;--line:#dce7ef;--white:#fff;--shadow:0 18px 50px rgba(8,43,76,.12)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}
+    .topbar{background:#05213b;color:#d8e8f4;font-size:13px}.topbar .container{display:flex;justify-content:space-between;gap:18px;padding:9px 0;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.2px;color:var(--navy)}
+    .logo{width:43px;height:43px;border-radius:13px;background:linear-gradient(145deg,var(--blue),var(--cyan));display:grid;place-items:center;color:#fff;font-size:17px;font-weight:900;box-shadow:0 8px 18px #0877bd35}
+    .brand small{display:block;font-size:10px;letter-spacing:2px;color:var(--muted);font-weight:700;margin-top:-3px}
+    .links{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700;color:#36516a}.links a:hover{color:var(--blue)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:8px;background:var(--blue);color:white;font-weight:750;font-size:13px;border:1px solid var(--blue);transition:.2s}
+    .btn:hover{background:#05649f;transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--navy);border-color:#a9c1d2}.btn.light{background:white;color:var(--navy);border-color:white}
+    .menu-btn{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
+    .hero{background:radial-gradient(circle at 80% 20%,#176b994d,transparent 34%),linear-gradient(115deg,#062744 0%,#0a426a 58%,#0877a5 100%);color:white;overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid #ffffff20;border-radius:50%;right:-170px;top:-180px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff06}
+    .hero-grid{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;padding:72px 0;position:relative;z-index:1}
+    .eyebrow{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:#80d9e7;font-weight:800}
+    h1{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-1.8px;margin:18px 0}
+    .hero p{max-width:570px;color:#d6e8f4;font-size:17px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{margin-top:35px;color:#b9d2e2;font-size:12px}
+    .visual{position:relative;min-height:380px;display:grid;place-items:center}
+    .orb{width:min(390px,90%);aspect-ratio:1;border-radius:50%;background:linear-gradient(145deg,#ffffff24,#ffffff05);border:1px solid #ffffff38;display:grid;place-items:center;box-shadow:inset 0 0 70px #ffffff10,0 35px 90px #00172b70;position:relative}
+    .orb:before,.orb:after{content:"";position:absolute;border:1px solid #a4e7ef55;border-radius:50%;inset:12%;transform:rotateX(65deg) rotateZ(25deg)}.orb:after{inset:2%;transform:rotateX(65deg) rotateZ(-28deg)}
+    .cross{font-size:104px;font-weight:200;color:#c7f5f7;text-shadow:0 0 35px #4dd4e5aa;z-index:1}
+    .float-card{position:absolute;background:#fff;color:var(--navy);padding:15px 18px;border-radius:12px;box-shadow:var(--shadow);font-size:12px;font-weight:800}
+    .float-card span{display:block;color:var(--muted);font-size:10px;font-weight:600}.fc1{top:12%;right:0}.fc2{bottom:12%;left:0}
+    section{padding:86px 0}.section-head{max-width:690px;margin-bottom:38px}.kicker{color:var(--blue);font-size:11px;font-weight:850;letter-spacing:2px;text-transform:uppercase}
+    h2{font-size:clamp(29px,3.5vw,42px);line-height:1.15;letter-spacing:-.8px;color:var(--navy);margin:10px 0 14px}
+    .section-head p,.muted{color:var(--muted)}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{border:1px solid var(--line);border-radius:13px;padding:25px;background:#fff;box-shadow:0 5px 20px #0a34500a;transition:.2s}
+    .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b8d8e9}
+    .icon{width:48px;height:48px;border-radius:12px;background:var(--pale);display:grid;place-items:center;color:var(--blue);font-size:22px;margin-bottom:18px}
+    h3{color:var(--navy);font-size:18px;margin:0 0 8px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .about{background:#f4f8fb}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}
+    .about-panel{background:linear-gradient(145deg,#0a3559,#0877a5);padding:38px;border-radius:18px;color:#fff;min-height:330px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow)}
+    .about-panel strong{font-size:44px;line-height:1.05}.about-panel p{color:#d1e6f2}
+    .checks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}.check{font-size:13px;font-weight:700;color:#35536b}.check:before{content:"✓";color:#0a9bb4;font-weight:900;margin-right:9px}
+    .products{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.product{padding:22px;border:1px solid var(--line);border-radius:12px;background:#fff}.product .icon{margin-bottom:15px}
+    .portal{background:linear-gradient(120deg,#062744,#0b5279);color:#fff}.portal h2{color:#fff}.portal .section-head p{color:#c6dce9}
+    .download-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.download-card{background:#fff;color:var(--ink);border-radius:14px;padding:28px;display:flex;gap:18px;align-items:flex-start}
+    .download-card .icon{flex-shrink:0;margin:0}.download-card p{font-size:13px;color:var(--muted);margin:5px 0 15px}
+    .tag{display:inline-block;background:#eaf5fa;color:#0877bd;font-size:10px;font-weight:850;padding:5px 8px;border-radius:5px;letter-spacing:.7px;margin-bottom:9px}
+    .download-card .btn{font-size:12px;padding:10px 14px}
+    .notice{font-size:12px;color:#c5dce9;margin-top:18px}
+    .cta{background:#edf6fb}.cta-box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .cta-box h2{font-size:30px;margin:0 0 8px}.cta-box p{margin:0;color:var(--muted);font-size:14px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.contact-list{display:grid;gap:16px}.contact-item{display:flex;gap:14px;align-items:flex-start}.contact-item .icon{margin:0;width:42px;height:42px}
+    form{display:grid;gap:12px}.field{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13px;background:#fff}textarea.field{min-height:115px;resize:vertical}
+    footer{background:#051f37;color:#c6d9e6;padding:48px 0 20px}.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:35px}.foot-brand{color:#fff}.foot-grid p,.foot-grid a{font-size:13px;color:#a9c2d2}.foot-grid a{display:block;margin:8px 0}.copyright{border-top:1px solid #ffffff20;padding-top:18px;font-size:11px;color:#8daabd;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:850px){.links{display:none;position:absolute;top:78px;left:0;right:0;background:white;padding:22px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu-btn{display:block}.nav>.btn{display:none}.hero-grid,.about-grid{grid-template-columns:1fr}.hero-grid{padding:65px 0}.visual{min-height:320px}.grid3{grid-template-columns:1fr 1fr}.products{grid-template-columns:1fr 1fr}.foot-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){section{padding:65px 0}.grid3,.download-grid,.contact-grid,.foot-grid{grid-template-columns:1fr}.hero-grid{gap:15px}.visual{min-height:270px}.orb{width:260px}.cross{font-size:78px}.float-card{padding:10px 12px}.fc1{right:-3px}.fc2{left:-3px}.checks{grid-template-columns:1fr}.cta-box{padding:25px;display:block}.cta-box .btn{margin-top:18px}.topbar .container{font-size:11px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span>Medical Equipment Sales • Engineering • Technical Service</span><span>Trust. Technology. Care.</span></div></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="logo">TME</span><span>TRUSTMED ENGINEERING<small>MEDICAL TECHNOLOGY SOLUTIONS</small></span></a>
+      <nav class="links" id="navlinks"><a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#solutions">SOLUTIONS</a><a href="#services">SERVICES</a><a href="#software">TRANSMED</a><a href="#contact">CONTACT</a></nav>
+      <a class="btn" href="#contact">Talk to our team</a><button class="menu-btn" aria-label="Open menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div><div class="eyebrow">Engineering excellence in healthcare</div><h1>Advancing Healthcare Through Trusted Technology.</h1><p>TrustMed Engineering (TME) delivers medical equipment solutions, dependable technical services and professional support to healthcare providers.</p><div class="hero-actions"><a class="btn light" href="#solutions">Explore Our Solutions&nbsp; →</a><a class="btn outline" style="color:#fff;border-color:#ffffff70" href="#contact">Contact Us</a></div><div class="hero-note">A commitment to quality, reliability and long-term partnership.</div></div>
+        <div class="visual"><div class="orb"><div class="cross">✚</div></div><div class="float-card fc1">MEDICAL TECHNOLOGY<span>Solutions for modern healthcare</span></div><div class="float-card fc2">ENGINEERING SUPPORT<span>Service you can depend on</span></div></div>
+      </div>
+    </section>
+    <section id="about"><div class="container about-grid">
+      <div class="about-panel"><div class="eyebrow">Who we are</div><strong>Built on trust.<br>Driven by service.</strong><p>Supporting healthcare professionals with technology and engineering expertise.</p><div style="font-size:11px;letter-spacing:1.5px;color:#a9dce9;font-weight:800">TRUSTMED ENGINEERING · TME</div></div>
+      <div><div class="kicker">About TrustMed Engineering</div><h2>Your partner in medical technology.</h2><p class="muted">TrustMed Engineering (TME) is a medical equipment sales and service company focused on helping healthcare facilities access dependable technology and responsive engineering support.</p><p class="muted">From product consultation to installation coordination, maintenance and technical assistance, our goal is to build lasting relationships through professionalism, transparency and service excellence.</p><div class="checks"><div class="check">Professional consultation</div><div class="check">Technical expertise</div><div class="check">Customer-focused support</div><div class="check">Long-term partnership</div></div></div>
+    </div></section>
+    <section class="about" id="solutions"><div class="container"><div class="section-head"><div class="kicker">Our solutions</div><h2>Technology for better care.</h2><p>Explore medical technology categories supported by our sales and engineering team. Product brands and model availability can be added to this section.</p></div>
+      <div class="products">
+        <div class="product"><div class="icon">⌁</div><h3>Ultrasound Systems</h3><p>Diagnostic ultrasound solutions for clinical environments.</p></div>
+        <div class="product"><div class="icon">◉</div><h3>MRI Systems</h3><p>Advanced magnetic resonance imaging technology.</p></div>
+        <div class="product"><div class="icon">▦</div><h3>CT & X-Ray</h3><p>Medical imaging solutions for diagnostic departments.</p></div>
+        <div class="product"><div class="icon">✚</div><h3>Other Medical Equipment</h3><p>Additional healthcare equipment and technology solutions.</p></div>
+      </div>
+    </div></section>
+    <section id="services"><div class="container"><div class="section-head"><div class="kicker">What we do</div><h2>Service built around your needs.</h2><p>Reliable support throughout the equipment lifecycle, delivered with care and engineering discipline.</p></div>
+      <div class="grid3">
+        <div class="card"><div class="icon">↗</div><h3>Sales & Consultation</h3><p>Product guidance and solution consultation to help healthcare facilities make informed equipment decisions.</p></div>
+        <div class="card"><div class="icon">⚙</div><h3>Installation & Commissioning</h3><p>Coordinated installation support and system commissioning according to applicable requirements.</p></div>
+        <div class="card"><div class="icon">⌁</div><h3>Maintenance & Service</h3><p>Preventive maintenance, troubleshooting coordination and responsive technical assistance.</p></div>
+      </div>
+    </div></section>
+    <section class="portal" id="software"><div class="container"><div class="section-head"><div class="kicker" style="color:#79d9e7">TME digital platform</div><h2>TransMed Software Download Center.</h2><p>Access the official TransMed application for supported devices. Choose your platform below.</p></div>
+      <div class="download-grid">
+        <div class="download-card"><div class="icon">▣</div><div><span class="tag">WINDOWS APPLICATION</span><h3>TransMed for Windows</h3><p>Desktop application for compatible Windows computers.</p><a class="btn" href="#" onclick="alert('Windows download link will be activated after the official installer is uploaded.');return false;">Download for Windows ↓</a></div></div>
+        <div class="download-card"><div class="icon">▯</div><div><span class="tag">ANDROID APPLICATION</span><h3>TransMed for Android</h3><p>Android application package for compatible mobile devices.</p><a class="btn" href="#" onclick="alert('Android download link will be activated after the official APK is uploaded.');return false;">Download APK ↓</a></div></div>
+      </div><div class="notice">Downloads will be enabled when the approved Windows installer (.exe) and Android package (.apk) are supplied. Publish only authorized, verified software builds.</div>
+    </div></section>
+    <section class="cta"><div class="container"><div class="cta-box"><div><h2>Let's build better healthcare together.</h2><p>Connect with TrustMed Engineering for product information, service support or business enquiries.</p></div><a class="btn" href="#contact">Get in touch →</a></div></div></section>
+    <section id="contact"><div class="container"><div class="section-head"><div class="kicker">Contact</div><h2>We're ready to support you.</h2><p>Contact our team for product enquiries, service assistance and business partnerships.</p></div>
+      <div class="contact-grid"><div class="contact-list">
+        <div class="contact-item"><div class="icon">⌖</div><div><h3>Office Address</h3><p class="muted">Add your official company address here.</p></div></div>
+        <div class="contact-item"><div class="icon">☎</div><div><h3>Phone</h3><p class="muted">Add your official business phone number.</p></div></div>
+        <div class="contact-item"><div class="icon">✉</div><div><h3>Email</h3><p class="muted">Add your official company email address.</p></div></div>
+      </div>
+      <form onsubmit="event.preventDefault();alert('Please connect this form to your company email or a form service before publishing.');"><input class="field" placeholder="Your name" required><input class="field" type="email" placeholder="Email address" required><input class="field" placeholder="Subject"><textarea class="field" placeholder="How can we help?"></textarea><button class="btn" type="submit">Send Enquiry →</button><small class="muted">Contact form activation requires connecting an email or form backend.</small></form></div>
+    </div></section>
+  </main>
+  <footer><div class="container"><div class="foot-grid">
+    <div><a class="brand foot-brand" href="#home"><span class="logo">TME</span><span>TRUSTMED ENGINEERING<small style="color:#a9c2d2">MEDICAL TECHNOLOGY SOLUTIONS</small></span></a><p>Professional medical equipment sales, engineering and technical service.</p></div>
+    <div><h3 style="color:#fff">Explore</h3><a href="#about">About Us</a><a href="#solutions">Our Solutions</a><a href="#services">Our Services</a></div>
+    <div><h3 style="color:#fff">Resources</h3><a href="#software">TransMed Download Center</a><a href="#contact">Contact & Support</a></div>
+  </div><div class="copyright"><span>© <span id="year"></span> TrustMed Engineering (TME). All rights reserved.</span><span>Designed for professional healthcare technology services.</span></div></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));</script>
+</body>
+</html>
